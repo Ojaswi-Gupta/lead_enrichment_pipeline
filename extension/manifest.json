@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Lead Enrichment Pipeline",
+  "version": "1.0",
+  "description": "Scrape leads from LinkedIn and websites and send them to your local enrichment pipeline.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Enrich Lead"
+  },
+  "host_permissions": [
+    "http://localhost:8000/*"
+  ]
+}

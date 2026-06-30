@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+
+# DB
+backend/leads.db
+backend/icp_config.db
+*.sqlite
+*.db
+
+# LLM Models
+backend/models/*.gguf
+backend/*.gguf
+backend/model_cache/
+backend/model_cache/
